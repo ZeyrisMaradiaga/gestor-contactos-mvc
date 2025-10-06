@@ -10,7 +10,7 @@ class ContactList {
     }
     addContact(nombre, email, telefono) {
         const newContact = {
-            id: crypto.randomUUID(),
+            id: Math.random().toString(36).substr(2, 9), // ID generado
             nombre,
             email,
             telefono
